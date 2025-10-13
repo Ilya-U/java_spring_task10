@@ -1,13 +1,13 @@
-package com.example.skillboxsevenapp;
+package com.example.springbootsimpletasktracker;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class SkillboxSevenAppApplication {
+public class SpringBootSimpleTaskTrackerApplication {
 
     public static void main(String[] args) {
-        SpringApplication.run(SkillboxSevenAppApplication.class, args);
+        SpringApplication.run(SpringBootSimpleTaskTrackerApplication.class, args);
     }
 
 }
